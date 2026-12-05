@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-24",
+  "provider": "Isaac",
+  "origin": "https://isaac2024.online",
+  "access_note": "本学习向导免费；网站文章可试看，全文和部分工作包需会员。价格和权益以实时页面为准。",
+  "resources": [
+    {
+      "id": "starter",
+      "title": "新手实用入门（简单）",
+      "url": "https://isaac2024.online/strategy/?group=starter",
+      "for": "第一次用AI完成实际任务",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "build",
+      "title": "如何开发小程序与 APP（中等）",
+      "url": "https://isaac2024.online/strategy/?group=app-dev",
+      "for": "把需求做成可运行的小工具",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "foundation",
+      "title": "AI 工程技术（专业）",
+      "url": "https://isaac2024.online/strategy/?group=foundation",
+      "for": "掌握提示词、能力边界和基础概念",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "fde",
+      "title": "企业 AI 落地（FDE）",
+      "url": "https://isaac2024.online/strategy/?group=fde",
+      "for": "场景梳理、验收和交付",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "cases",
+      "title": "AI 落地 best practice",
+      "url": "https://isaac2024.online/strategy/?group=fde&category=%E6%A1%88%E4%BE%8B",
+      "for": "带着业务问题读实践案例",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "marketing",
+      "title": "销售与客户经营",
+      "url": "https://isaac2024.online/strategy/?section=marketing&category=%E9%94%80%E5%94%AE",
+      "for": "营销内容、销售与客户经营",
+      "access": "文章试看；全文按会员规则"
+    },
+    {
+      "id": "skills",
+      "title": "Skill 与工作包",
+      "url": "https://isaac2024.online/skills/",
+      "for": "查看工作包的实际能力和使用条件",
+      "access": "本学习向导免费；其他包按页面会员要求"
+    },
+    {
+      "id": "membership",
+      "title": "会员说明",
+      "url": "https://isaac2024.online/membership/",
+      "for": "核实当前价格、文章权益和工作包权限",
+      "access": "公开说明；用户自主决定是否购买"
+    },
+    {
+      "id": "services",
+      "title": "产品与服务",
+      "url": "https://isaac2024.online/about/",
+      "for": "AI工作坊共创、AI知识库与大脑、AI合规审查、AI自适应智能客服",
+      "access": "公开介绍；实际服务范围以沟通确认内容为准"
+    },
+    {
+      "id": "camp",
+      "title": "AI 咨询营",
+      "url": "https://isaac2024.online/camp/",
+      "for": "了解交流、培训和咨询营权益",
+      "access": "公开说明；参与条件见页面"
+    }
+  ]
+}
