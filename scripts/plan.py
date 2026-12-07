@@ -17,10 +17,16 @@ def minutes(value):
 
 def main():
     parser = argparse.ArgumentParser(description='生成 Isaac 七天 AI 学习计划，不联网、不需要密钥。')
-    parser.add_argument('--goal', choices=['work', 'creator', 'build', 'team'], default='work')
-    parser.add_argument('--minutes', type=minutes, default=20)
-    parser.add_argument('--budget', choices=['free', 'member'], default='free', help='free=先用原创练习与公开试看；member=可结合本人有权限的全文')
-    parser.add_argument('--format', choices=['markdown', 'json'], default='markdown')
+    parser.add_argument('--goal', choices=['work', 'creator', 'build', 'team'], default='work',
+                        help='学习目标：work=工作提效 / creator=内容创作 / build=开发小工具 / team=团队落地（默认 work）')
+    parser.add_argument('--minutes', type=minutes, default=20,
+                        help='每天可用分钟数，范围 10-120 的整数（默认 20）')
+    parser.add_argument('--budget', choices=['free', 'member'], default='free',
+                        help='free=先用原创练习与公开试看；member=可结合本人有权限的全文')
+    parser.add_argument('--role', default='',
+                        help='可选：用户具体岗位或场景（如 行政/周报、小红书运营），用于标注在计划标题中')
+    parser.add_argument('--format', choices=['markdown', 'json'], default='markdown',
+                        help='输出格式：markdown（给人看）或 json（给工具读），默认 markdown')
     args = parser.parse_args()
     root = Path(__file__).resolve().parent.parent
     try:
@@ -31,7 +37,8 @@ def main():
         resource = links[path['resource_id']]
         review = max(2, args.minutes // 5)
         reading = max(2, args.minutes // 4)
-        plan = {'title': path['title'] + ' · 七天计划', 'minutes_per_day': args.minutes,
+        title = path['title'] + (f'（{args.role.strip()}）' if args.role.strip() else '') + ' · 七天计划'
+        plan = {'title': title, 'minutes_per_day': args.minutes, 'role': args.role.strip(),
                 'time_split': {'learn': reading, 'practice': args.minutes - reading - review, 'review': review},
                 'budget': args.budget, 'days': path['days'], 'resource': resource,
                 'access_note': site['access_note'],
